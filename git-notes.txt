@@ -1,4 +1,5 @@
 this is git file
+<<<<<<< HEAD
 git
 re
 er
@@ -24,3 +25,8 @@ f
 
 sds
 b
+=======
+git git 
+git
+git
+>>>>>>> d8737512e9e81bc4ec44ba9cedbb368ac8159dfe
